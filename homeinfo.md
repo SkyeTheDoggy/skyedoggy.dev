@@ -16,7 +16,7 @@ Don't forget to check my work and socials below and in the navigation menu. (｡
 
 A list with my socials.
 
-- <img class="icon small" src="icons/bluesky.svg"></img> [BlueSky](https://skye.doggy.moe)
+- <img class="icon small" src="icons/bluesky.svg"></img> [BlueSky](https://bsky.app/profile/skyedoggy.dev)
 - <img class="icon small" src="icons/github.svg"></img> [GitHub](https://github.com/SkyeTheDoggy)
 - <img class="icon small" src="icons/youtube.svg"></img> [YouTube](https://www.youtube.com/@SkyeTheDoggy)
 
